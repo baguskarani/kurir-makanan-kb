@@ -1,5 +1,5 @@
 # Kurir Makanan
-Modul: BFS, DFS, Greedy, A*, Logika Fuzzy, Genetic Algorithm.
+Modul: A*, Logika Fuzzy, Genetic Algorithm.
 
 ## Instalasi
 Python 3.9+ lalu `pip install matplotlib`

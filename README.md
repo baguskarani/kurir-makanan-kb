@@ -4,7 +4,7 @@ Tugas Besar Praktikum Kecerdasan Buatan, Teknik Komputer, Telkom University Sura
 
 Satu kurir mengantar makanan ke 8 pelanggan di peta jalan 15x15. Program menentukan urutan pengantaran berdasarkan ongkos jalan, suhu makanan, dan kepadatan jalan.
 
-**Modul:** BFS, DFS, Greedy Best-First Search, A*, Logika Fuzzy, Genetic Algorithm.
+**Modul:** A*, Logika Fuzzy, Genetic Algorithm.
 
 ## Alur Sistem
 
@@ -56,8 +56,8 @@ Peta, pelanggan, bobot prioritas, dan parameter GA dapat diubah di `config.json`
 
 ## Video Demo
 
-(isi tautan)
+[(Demo)](https://drive.google.com/file/d/140_SwsDAJ2geb3djJk2CnvnsA6ZXKwCj/view?usp=sharing)
 
 ## Bantuan AI dan Sumber
 
-Claude (Anthropic) digunakan untuk membantu membuat kode awal, README, draf laporan, dan naskah video.
+Claude (Anthropic) digunakan untuk membantu membuat kode awal

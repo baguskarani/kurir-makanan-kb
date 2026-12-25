@@ -14,4 +14,4 @@ Peta, pelanggan, dan parameter GA diubah di `config.json`.
 Simbol: `.`=1, `m`=3, `x`=5, `#`=tertutup, `S`=awal.
 
 Link video demo: (isi)
-Bantuan AI: Claude (Anthropic) untuk kode awal dan README.
+Bantuan AI: Claude (Anthropic) untuk kode awal
